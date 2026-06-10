@@ -1,0 +1,9 @@
+# R / Shiny
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+
+# OS / editor cruft
+.DS_Store
+*.swp
